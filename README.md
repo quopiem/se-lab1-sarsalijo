@@ -2,7 +2,7 @@
 
 ## About me
 - Name: John Miko Sarsalijo
-- Section: BSCS-DS 3
+- Section: 9413
 - Course goal: I want to get comfortable working with Git branches in a team and catch my own bugs with tests before pushing code.
 
 ## Project idea
